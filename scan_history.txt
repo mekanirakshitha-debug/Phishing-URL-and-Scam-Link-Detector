@@ -1,0 +1,3 @@
+URL: https://linkedin.com | Risk Score: 9 | Status: DANGEROUS - Likely Phishing Link (High Risk)
+URL: http://gov.in | Risk Score: 10 | Status: DANGEROUS - Likely Phishing Link (High Risk)
+URL: http://fake.in | Risk Score: 10 | Status: DANGEROUS - Likely Phishing Link (High Risk)
