@@ -1,7 +1,7 @@
 # Phishing URL & Scam Link Detector
 A rule-based Pyhton security tool that scans website URLs for common phishing patterns,calculates a risk score, and logs scan history locally.
 
-##Features
+## Features
 - **Protocol Verification:** Checks whether the URL uses secure 'HTTPS' encryption.
 - **Length & Structure Analysis:** Flags unusually long URLs (>75 characters),'@' symbol redirection tricks,and excessive subdomains.
 - **Scam Keyword Detection:** Scans links for high-risk keywords (e.g.,'login,'verify','bank','kyc','free','winner').
